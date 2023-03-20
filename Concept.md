@@ -1,11 +1,11 @@
-## Muziek (en muziekliefhebbers) matching app
+## Music (and music lovers) matching app
 
-### Brainstormsessie project tech les // 20 maart 2023
-Ons idee is om onze voornaamste onderwerpen te combineren tot een sociale muziekapp, waarin gebruikers nieuwe muziek ontdekken en op basis daarvan nieuwe mensen ontmoeten (die dezelfde muziek hebben ontdekt).
+### Brainstorming session project tech lesson // March 20, 2023
+Our plan is to combine our main topics into a social music app, where users discover new music and meet new people (who have discovered the same music) based on the song they matched with.
 
-Binnen deze applicatie is ons plan om de features als volgt te verdelen:
-* Tristan: registreren / inloggen
-* Brianne: Matchen
-* Elaine: Filteren
-* Jarno: Volgen / opslaan 
-* Brian: Liken
+Within this application, our plan is to distribute the features as follows:
+* Tristan: Register / log in
+* Brianne: Match
+* Elaine: Filter
+* Jarno: Track/Save
+* Brian: Like
