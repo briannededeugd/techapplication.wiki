@@ -8,7 +8,7 @@
 
 ### Commit messages
 * FIX: for bug fixes
-* COM: comments for clarififation
+* COM: comments for clarification
 * FEAT: new code / feature
 * REF: refactoring to improve code
 * ADD: create or edit map structure
