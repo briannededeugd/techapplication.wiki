@@ -1,20 +1,22 @@
-Camelcase
+### Code
+* Camelcase
+* Arrow functions
+* Semicolons at line ends
+* Single quotes, with the exception of:
+  - Code blocks to clarify the code 
+  - Comments to explain the code
 
-Arrow functions
+### Commit messages
+* FIX: for bug fixes
+* COM: comments for clarififation
+* FEAT: new code / feature
+* REF: refactoring
+* ADD: create or edit map structure
 
-semicolons
+### Branches set-up:
 
-Commit msg: FIX, COM, FEAT, REF
+`Yourname_Featurename`
 
-
-Branches setp up:
-
-Yourname_Featurename
-
-enkele aanhalingstekens m.u.v. 
-
-Code blocks voor verschillende onderwerpen 
-
-Comments voor stukken code om uit te leggen
+For example: tristan_registreren
 
 ******** Wordt nog aangepast ********
