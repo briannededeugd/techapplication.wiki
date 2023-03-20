@@ -7,5 +7,5 @@ Binnen deze applicatie is ons plan om de features als volgt te verdelen:
 * Tristan: registreren / inloggen
 * Brianne: Matchen
 * Elaine: Filteren
-* Jarno: Opslaan
+* Jarno: Volgen / opslaan 
 * Brian: Liken
