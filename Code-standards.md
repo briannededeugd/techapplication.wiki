@@ -10,7 +10,7 @@
 * FIX: for bug fixes
 * COM: comments for clarififation
 * FEAT: new code / feature
-* REF: refactoring
+* REF: refactoring to improve code
 * ADD: create or edit map structure
 
 ### Branches set-up:
