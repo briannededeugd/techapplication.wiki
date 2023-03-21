@@ -47,4 +47,16 @@ For comments, install the 'Comment headers' plugin. To make the distinction betw
 
 For example: tristan_registreren
 
+### Te installeren npm packages
+* mongoose
+* dotenv
+* bcrypt
+* ejs
+* env
+* eslint
+* express
+* mongodb
+* nodemon
+* slug
+
 **Wordt nog aangepast**
