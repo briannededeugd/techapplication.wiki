@@ -1,6 +1,6 @@
 ### Team Rules
-* [Code Standards]()
-* [Concept and Work Distribution]()
+* [Code Standards](https://github.com/briannededeugd/techapplication/wiki/Code-standards)
+* [Concept and Work Distribution](https://github.com/briannededeugd/techapplication/wiki/Concept)
 * [Design and Interface]()
 
 ### Server-side
@@ -10,7 +10,7 @@
 
 ### Client-side
 * [APIs]()
-* [Progressive E%nhancement]()
+* [Progressive Enhancement]()
 
 ### Meta
 * [Feedback]()
