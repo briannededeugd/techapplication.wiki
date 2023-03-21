@@ -11,7 +11,7 @@
 * COM: comments for clarification
 * FEAT: new code / feature
 * REF: refactoring to improve code
-* ADD: create or edit map structure
+* ADD: create or edit map structure / add files
 
 ### Branches set-up:
 
