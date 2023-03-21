@@ -47,7 +47,7 @@ For comments, install the 'Comment headers' plugin. To make the distinction betw
 
 For example: tristan_registreren
 
-### Te installeren npm packages
+### npm packages to install
 * mongoose
 * dotenv
 * bcrypt
@@ -58,5 +58,3 @@ For example: tristan_registreren
 * mongodb
 * nodemon
 * slug
-
-**Wordt nog aangepast**
