@@ -9,7 +9,32 @@
 #### *Comments
 For comments, install the 'Comment headers' plugin. To make the distinction between headers of sections and headers of code, we use `//header-lg` for large headers and `/header-sm` for smaller headers. For example, we'd use `//header-lg` to say, this section is for the routes. And we'd use `/header-sm` to say, this route is for the registration feature. That way, we've distinguished the types of code in such a way that it is easier to read and understand for our team members.
 
+`//header-lg` example:
+
+```js
+
+/**========================================================================
+ *                            Section Header
+ *========================================================================**/ 
+```
+
+`/header-sm` example:
+
+```js
+
+/**----------------------
+ *    Code Header
+ *------------------------**/
+```
+
+`//` example: 
+
+```js
+// Line specific comment
+```
+
 ### Commit messages
+
 * FIX: for bug fixes
 * COM: comments for clarification
 * FEAT: new code / feature
@@ -22,4 +47,4 @@ For comments, install the 'Comment headers' plugin. To make the distinction betw
 
 For example: tristan_registreren
 
-******** Wordt nog aangepast ********
+**Wordt nog aangepast**
