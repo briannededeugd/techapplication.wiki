@@ -8,4 +8,4 @@ Within this application, our plan is to distribute the features as follows:
 * Brianne: Match
 * Elaine: Filter
 * Jarno: Track/Save
-* Brian: Like
+* Bryan: Like
