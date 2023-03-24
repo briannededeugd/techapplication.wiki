@@ -1,0 +1,79 @@
+## Application progress
+
+### Week One
+* Set up the main branch in the first project class, including server.js, folders, .gitignore, package.json and all required npm packages.
+* Decided on an application (the type, the features, the relation between the features), code standards, work distribution.
+* Everyone started on their individual feature, momentarily disregarding the frontend and focusing on making the code work.
+
+### Week Two
+
+### Week Three
+
+## Individual progress
+
+### Jarno
+#### Week One
+*
+*
+
+#### Week Two
+*
+*
+
+#### Week Three
+*
+*
+
+### Tristan
+#### Week One
+*
+*
+
+#### Week Two
+*
+*
+
+#### Week Three
+*
+*
+
+### Elaine
+#### Week One
+*
+*
+
+#### Week Two
+*
+*
+
+#### Week Three
+*
+*
+
+### Brianne
+#### Week One
+* Set up the team repository and the database
+* Helped implement Mongoose and its schemas
+* Inserted audios and album covers in the 'public' folder
+* Built all 'matching' pages and started on feature working (collecting user input, filtering through song collection, calculating and returning best match)
+
+#### Week Two
+*
+*
+
+#### Week Three
+*
+*
+
+### Bryan
+#### Week One
+*
+*
+
+#### Week Two
+*
+*
+
+#### Week Three
+*
+*
