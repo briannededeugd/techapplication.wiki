@@ -58,8 +58,9 @@
 * Built all 'matching' pages and started on feature working (collecting user input, filtering through song collection, calculating and returning best match)
 
 #### Week Two
-*
-*
+* Made feature work (collecting user input, filtering, calculating and returning best match)
+* Added client-side JS, like the audio player
+* Fixed basic layout using grid
 
 #### Week Three
 *
