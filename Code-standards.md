@@ -47,14 +47,20 @@ For comments, install the 'Comment headers' plugin. To make the distinction betw
 
 For example: tristan_registreren
 
-### npm packages to install
+### npm packages to install as a dependency:
 * mongoose
 * dotenv
 * bcrypt
 * ejs
 * env
-* eslint
 * express
 * mongodb
 * nodemon
 * slug
+
+### npm packages to install as a dev dependency:
+* eslint
+* @typescript-eslint/parser
+* @typescript-eslint/eslint-plugin
+
+This is to ensure packages are consistent and to prevent multiple conflicts in the package(-lock).json.
