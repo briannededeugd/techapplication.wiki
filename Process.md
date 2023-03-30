@@ -6,8 +6,16 @@
 * Everyone started on their individual feature, momentarily disregarding the frontend and focusing on making the code work.
 
 ### Week Two
+* Gradually merged as much as possible to main branch
+* Fixed routes that weren't working
+* Finished all of our individual features
+* Set up a style guide
+* Styled the application
 
 ### Week Three
+* 
+*
+*
 
 ## Individual progress
 
@@ -61,6 +69,7 @@
 * Made feature work (collecting user input, filtering, calculating and returning best match)
 * Added client-side JS, like the audio player
 * Fixed basic layout using grid
+* Styled my pages
 
 #### Week Three
 *
