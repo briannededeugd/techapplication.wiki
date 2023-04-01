@@ -72,8 +72,8 @@
 * Styled my pages
 
 #### Week Three
-*
-*
+* Added second to fifth best matches to result page (in code (JS) and layout (EJS + CSS))
+* Converted to controllers
 
 ### Bryan
 #### Week One
