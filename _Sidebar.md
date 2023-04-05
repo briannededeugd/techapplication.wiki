@@ -10,7 +10,7 @@
 
 ### Client-side
 * [APIs]()
-* [Progressive Enhancement]()
+* [🔌 Progressive Enhancement](https://github.com/briannededeugd/techapplication/wiki/Progressive-Enhancement)
 
 ### Meta
 * [Feedback]()
