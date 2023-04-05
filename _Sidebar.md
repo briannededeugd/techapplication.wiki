@@ -1,12 +1,12 @@
 ### Team Rules
-* [Code Standards](https://github.com/briannededeugd/techapplication/wiki/Code-standards)
-* [Concept and Work Distribution](https://github.com/briannededeugd/techapplication/wiki/Concept)
-* [Design and Interface](https://github.com/briannededeugd/techapplication/wiki/Design)
+* [⚙️ Code Standards](https://github.com/briannededeugd/techapplication/wiki/Code-standards)
+* [🎧 Concept and Work Distribution](https://github.com/briannededeugd/techapplication/wiki/Concept)
+* [🎨 Design and Interface](https://github.com/briannededeugd/techapplication/wiki/Design)
 
 ### Server-side
-* [Application structure]()
-* [Database structure]()
-* [Version Control and Deployment]()
+* [🖥️ Application structure]()
+* [🗄️ Database structure]()
+* [📂 Version Control and Deployment]()
 
 ### Client-side
 * [APIs]()
@@ -14,5 +14,5 @@
 
 ### Meta
 * [Feedback]()
-* [Process](https://github.com/briannededeugd/techapplication/wiki/Process)
+* [💬 Process](https://github.com/briannededeugd/techapplication/wiki/Process)
 * [Resources]()
