@@ -7,6 +7,7 @@
 
 ### Week Two
 * Gradually merged as much as possible to main branch
+* Additional code standard agreements regarding merging issues with (dev) dependencies
 * Fixed routes that weren't working
 * Finished all of our individual features
 * Set up a style guide
@@ -47,16 +48,18 @@
 
 ### Elaine
 #### Week One
-*
-*
+* Helping with setting up main branch and setup of my own feature branch `elaine_filter`
+* Added filter pages in EJS, started working on routes in JS
 
 #### Week Two
-*
-*
+* Working filter feature in route, added data where user can see the filters selected on results page
+* Merge debugging
+* Setup of the style guidelines in Adobe XD with Bryan
+* Styling of pages using said style guidelines
 
 #### Week Three
-*
-*
+* Implemented MVC model by adding a `filteringController` controller and made it work
+* Final minor styling and view changes in relation to the database
 
 ### Brianne
 #### Week One
