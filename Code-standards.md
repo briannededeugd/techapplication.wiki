@@ -1,7 +1,8 @@
-**Take time to decide the code style and standard that your team will adhere to during the rest of the project. Are you going to use es5 or es6? How are you going to setup your linting rules?**
-
 # ⚙️ Code Standards
 We have established code standards for the team to ensure that the written code, workflow and installing packages remain consistent in the repository.
+
+### ES6
+As a team, we're making use of ES6, which allows us to use arrow functions, simplified object and arrow creation and `let` and `const` variables.
 
 ### Code
 * camelCase as naming convention
