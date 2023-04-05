@@ -14,9 +14,9 @@
 * Styled the application
 
 ### Week Three
-* 
-*
-*
+* Resolved conflicts between our branches (via Teams call and VSCode)
+* Fixed smaller errors
+* Assigned Wiki chapters to each team member, finished writing it
 
 ## Individual progress
 
