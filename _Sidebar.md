@@ -6,7 +6,7 @@
 ### Server-side
 * [🖥️ Application structure]()
 * [🗄️ Database structure]()
-* [📂 Version Control and Deployment]()
+* [📂 Version Control and Deployment](https://github.com/briannededeugd/techapplication/wiki/Version-Control-&-Deployment)
 
 ### Client-side
 * [APIs]()
