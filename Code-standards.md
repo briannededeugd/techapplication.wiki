@@ -1,3 +1,5 @@
+**Take time to decide the code style and standard that your team will adhere to during the rest of the project. Are you going to use es5 or es6? How are you going to setup your linting rules?**
+
 # ⚙️ Code Standards
 We have established code standards for the team to ensure that the written code, workflow and installing packages remain consistent in the repository.
 
