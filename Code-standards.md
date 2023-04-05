@@ -1,5 +1,8 @@
+# Code Standards
+We have established code standards for the team to ensure that the written code, workflow and installing packages remain consistent in the repository.
+
 ### Code
-* Camelcase
+* camelCase as naming convention
 * Arrow functions
 * Semicolons at line ends
 * Single quotes, with the exception of:
