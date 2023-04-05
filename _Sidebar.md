@@ -1,6 +1,6 @@
 ### Team Rules
 * [⚙️ Code Standards](https://github.com/briannededeugd/techapplication/wiki/Code-standards)
-* [🎧 Concept and Work Distribution](https://github.com/briannededeugd/techapplication/wiki/Concept)
+* [🎧 Concept and Work Distribution](https://github.com/briannededeugd/techapplication/wiki/Concept-&-MVP)
 * [🎨 Design and Wireframes](https://github.com/briannededeugd/techapplication/wiki/Design)
 
 ### Server-side
