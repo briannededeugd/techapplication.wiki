@@ -80,13 +80,14 @@
 
 ### Bryan
 #### Week One
-*
-*
+* Setup of my own feature branch `bryan_liking`
+* Added liking pages in EJS, started working on routes in JS
 
 #### Week Two
-*
-*
+* Merge debugging and creating new branches
+* Helped setting up of the style guidelines in Adobe XD with Elaine
+* Styled liking page using said style guidelines
 
 #### Week Three
-*
-*
+* Fixed smaller styling errors 
+* Worked on Readme
