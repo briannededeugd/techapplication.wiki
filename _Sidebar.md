@@ -4,7 +4,7 @@
 * [🎨 Design and Wireframes](https://github.com/briannededeugd/techapplication/wiki/Design)
 
 ### Server-side
-* [🖥️ Application structure]()
+* [🖥️ Application structure](https://github.com/briannededeugd/techapplication/wiki/Application-Structure)
 * [🗄️ Database structure]()
 * [📂 Version Control and Deployment](https://github.com/briannededeugd/techapplication/wiki/Version-Control-&-Deployment)
 
