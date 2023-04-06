@@ -22,19 +22,19 @@
 
 ### Jarno
 #### Week One
-*Created a project template containing working routers, a working server, all necessary folders and a unique branch for every team member.
-*Started working on implementing my feature into the team project.
-*Helped implement Mongoose and the necessary schemas.
+* Created a project template containing working routers, a working server, all necessary folders and a unique branch for every team member.
+* Started working on implementing my feature into the team project.
+* Helped implement Mongoose and the necessary schemas.
 
 #### Week Two
-*Got my feature working in the project environment.
-*Created a working responsive Navigation Bar with links to every teammates route. 
-*Helped my team with bugfixing and Git (pushing, pulling and merging).
+* Got my feature working in the project environment.
+* Created a working responsive Navigation Bar with links to every teammates route. 
+* Helped my team with bugfixing and Git (pushing, pulling and merging).
 
 #### Week Three
-*Progressively enhanced my feature by adding a confirm button, whenever the user wants to unfollow someone the application will ask for confirmation before completing the task.
-*Created controllers and rewrote my code to use the MVC’s.
-*Merged all branches into the main with every teammate so that all (or most of) the functional code was ready for submission.
+* Progressively enhanced my feature by adding a confirm button, whenever the user wants to unfollow someone the application will ask for confirmation before completing the task.
+* Created controllers and rewrote my code to use the MVC’s.
+* Merged all branches into the main with every teammate so that all (or most of) the functional code was ready for submission.
 
 ### Tristan
 #### Week One
