@@ -1,4 +1,4 @@
-# 💾 Compression formats
+# 📦 Compression formats
 
 With compressing files in Node and Express, you decrease the amount of downloadable data being sent through or from a website or app. 
 
