@@ -95,6 +95,8 @@ If all of these were to fall away, users still have access to the Spotify link a
 
 Users can follow and unfollow other users, to enhance this experience I created a confirm button. This pops up in a <dialog> when the user clicks the unfollow button, when the user clicks follow nothing happens.
 
+When the dialog pops up the user has two options, 'cancel' or 'confirm'. 'Cancel' stops the action of unfollowing and makes the dialog disappear. 'Confirm' proceeds the action of unfollowing and makes the dialog disappear.
+
 ```js
 // Get all the unfollow buttons
 const unfollowButtons = document.querySelectorAll('form button');
