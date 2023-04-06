@@ -11,6 +11,7 @@
 ### Client-side
 * [💾 APIs](https://github.com/briannededeugd/techapplication/wiki/APIs)
 * [🔌 Progressive Enhancement](https://github.com/briannededeugd/techapplication/wiki/Progressive-Enhancement)
+* [📦 Compression Formats](https://github.com/briannededeugd/techapplication/wiki/Compression)
 
 ### Meta
 * [🚠 Process](https://github.com/briannededeugd/techapplication/wiki/Process)
