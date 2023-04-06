@@ -18,7 +18,7 @@ This compression format can be used as middleware or proxy, but since we're usin
 
 ## HTTP 304 Not Modified and 200 OK
 
-In order to see the content encoding, content-type and content-length (file size in bytes) option in the browser, you’ll have to get a 200 OK HTTP request to see it.
+In order to see the content encoding, content-type and content-length (file size in bytes) option in the browser, you’ll have to get a 200 OK HTTP request to see it. We will use the Explore page for example:
 
 ***
 
