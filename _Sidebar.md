@@ -9,7 +9,7 @@
 * [📂 Version Control and Deployment](https://github.com/briannededeugd/techapplication/wiki/Version-Control-&-Deployment)
 
 ### Client-side
-* [APIs]()
+* [💾 APIs](https://github.com/briannededeugd/techapplication/wiki/APIs)
 * [🔌 Progressive Enhancement](https://github.com/briannededeugd/techapplication/wiki/Progressive-Enhancement)
 
 ### Meta
