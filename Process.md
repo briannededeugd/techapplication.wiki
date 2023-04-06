@@ -38,16 +38,19 @@
 
 ### Tristan
 #### Week One
-*
-*
+* Made the project template with Jarno. Setting up server, basic file structure and downloading required npm packages
+* Started building out the register feature.
+* Started learning mongoose and implementing this in my feature.
 
 #### Week Two
-*
-*
+* Started working with passport and sessions to register and log in users.
+* Fixed routing in my feature
 
 #### Week Three
-*
-*
+* Created controllers and tried to make the remove account part.
+* Added styling to my pages.
+* Finalized my feature and merged everything.
+* Made necessary wiki pages.
 
 ### Elaine
 #### Week One
