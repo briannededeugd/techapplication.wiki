@@ -1,6 +1,6 @@
-# 📦 Compression formats
+# 📦 Compression Formats
 
-With compressing files in Node and Express, you decrease the amount of downloadable data being sent through or from a website or app. 
+By compressing files in Node and Express, you decrease the amount of downloadable data being sent through or from a website or app. 
 
 With each HTTP request or response, browsers can add extra information about the assets. With the request header, you’ll see this extra information, but also the accept-encoding option which lets you see what encoding or compression formats are supported and used.
 
