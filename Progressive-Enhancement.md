@@ -92,3 +92,47 @@ if (audio) {
 If all of these were to fall away, users still have access to the Spotify link and can still view which songs they matched with. Therefore, the frontend JS is really merely to enhance the experience, but never vital for the 'experiencing' in itself.
 
 ## Following and Unfollowing
+
+Users can follow and unfollow other users, to enhance this experience I created a confirm button. This pops up in a <dialog> when the user clicks the unfollow button, when the user clicks follow nothing happens.
+
+```js
+// Get all the unfollow buttons
+const unfollowButtons = document.querySelectorAll('form button');
+
+// Loop through each button and add an event listener to display the dialog
+unfollowButtons.forEach(button => {
+	button.addEventListener('click', event => {
+		event.preventDefault();
+		// Get the form element containing the button that was clicked
+		const form = event.currentTarget.parentNode;
+		const profileId = form.dataset.profileId;
+		const dialog = document.createElement('dialog');
+		dialog.setAttribute('data-id', profileId);
+		dialog.innerHTML = `
+      <form method="dialog">
+        <label>Are you sure you want to unfollow?</label>
+        <button type="button" id="cancelBtn" value="cancel">Cancel</button>
+        <button type="submit" id="confirmBtn" value="default">Confirm</button>
+      </form>
+    `;
+		document.body.appendChild(dialog);
+		dialog.showModal();
+
+		// Handle click event for confirm button
+		const confirmBtn = dialog.querySelector('#confirmBtn');
+		confirmBtn.addEventListener('click', event => {
+			event.preventDefault();
+			form.setAttribute('action', `/following/followlist/${profileId}`);
+			form.submit();
+		});
+
+		// Handle click event for cancel button
+		const cancelBtn = dialog.querySelector('#cancelBtn');
+		cancelBtn.addEventListener('click', event => {
+			event.preventDefault();
+			dialog.close();
+		});
+	});
+});
+
+```
