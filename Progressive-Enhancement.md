@@ -109,12 +109,12 @@ unfollowButtons.forEach(button => {
 		const dialog = document.createElement('dialog');
 		dialog.setAttribute('data-id', profileId);
 		dialog.innerHTML = `
-      <form method="dialog">
-        <label>Are you sure you want to unfollow?</label>
-        <button type="button" id="cancelBtn" value="cancel">Cancel</button>
-        <button type="submit" id="confirmBtn" value="default">Confirm</button>
-      </form>
-    `;
+                    <form method="dialog">
+                        <label>Are you sure you want to unfollow?</label>
+                        <button type="button" id="cancelBtn" value="cancel">Cancel</button>
+                        <button type="submit" id="confirmBtn" value="default">Confirm</button>
+                    </form>
+                `;
 		document.body.appendChild(dialog);
 		dialog.showModal();
 
