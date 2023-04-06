@@ -13,6 +13,5 @@
 * [🔌 Progressive Enhancement](https://github.com/briannededeugd/techapplication/wiki/Progressive-Enhancement)
 
 ### Meta
-* [💬 Feedback]()
 * [🚠 Process](https://github.com/briannededeugd/techapplication/wiki/Process)
 * [💼 Resources](https://github.com/briannededeugd/techapplication/wiki/Resources)
